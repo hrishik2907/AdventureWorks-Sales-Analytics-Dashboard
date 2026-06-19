@@ -68,7 +68,7 @@ This project was developed as part of my internship learning and analytics work 
 
 Provides a high-level summary of business performance, including revenue, orders, tax amount, freight cost, top products, top customers, and business highlights.
 
-![Executive Overview](Dashboard%20Screenshots/Executive%20Overview.png)
+![Executive Overview](Executive%20Overview.png)
 
 ---
 
@@ -76,7 +76,7 @@ Provides a high-level summary of business performance, including revenue, orders
 
 Analyzes sales performance across countries, states, and cities using maps, regional KPIs, and location-based insights.
 
-![Geographic Analysis](Dashboard%20Screenshots/Geographic%20Analysis.png)
+![Geographic Analysis](Geographic%20Analysis.png)
 
 ---
 
@@ -84,7 +84,7 @@ Analyzes sales performance across countries, states, and cities using maps, regi
 
 Identifies top-performing customers, customer revenue contribution, purchasing trends, and customer-level performance metrics.
 
-![Customer Analysis](Dashboard%20Screenshots/Customer%20Analysis.png)
+![Customer Analysis](Customer%20Analysis.png)
 
 ---
 
@@ -92,7 +92,7 @@ Identifies top-performing customers, customer revenue contribution, purchasing t
 
 Provides insights into product performance, category contribution, revenue trends, and order analysis.
 
-![Product Analysis](Dashboard%20Screenshots/Product%20Analysis.png)
+![Product Analysis](Product%20Analysis.png)
 
 ---
 
@@ -100,7 +100,7 @@ Provides insights into product performance, category contribution, revenue trend
 
 Allows users to drill into individual products and analyze detailed performance metrics, revenue trends, order patterns, and geographic distribution.
 
-![Product Drill Through](Dashboard%20Screenshots/Product%20Drill%20Through.png)
+![Product Drill Through](Product%20Drill%20Through.png)
 
 ---
 
@@ -167,24 +167,16 @@ This project was developed using SQL Server, PySpark, Power BI, and DAX. AI-assi
 
 ## Repository Contents
 
-```text
 AdventureWorks-Sales-Analytics-Dashboard
-│
-├── README.md
-│
-├── Dashboard Screenshots
-│   ├── Executive Overview.png
-│   ├── Geographic Analysis.png
-│   ├── Customer Analysis.png
-│   ├── Product Analysis.png
-│   └── Product Drill Through.png
-│
-├── Power BI Dashboard
-│   └── AdventureWorks_Sales_Dashboard.pbix
-│
-└── PySpark Notebook
-    └── AdventureWorks_Transformation.ipynb
-```
+
+* README.md
+* Adventure_Works.ipynb
+* Adventure_Works_Sales_Dashboard.pbix
+* Executive Overview.png
+* Geographic Analysis.png
+* Customer Analysis.png
+* Product Analysis.png
+* Product Drill Through.png
 
 ---
 
@@ -210,3 +202,14 @@ AdventureWorks-Sales-Analytics-Dashboard
 
 MS Business Analytics
 University of New Haven
+
+### Skills Demonstrated Through This Project
+
+* SQL Server Data Extraction
+* PySpark Data Transformation
+* Power BI Dashboard Development
+* DAX Measure Development
+* Data Modeling
+* Business Intelligence Reporting
+* Interactive Analytics
+* Executive Dashboard Design
